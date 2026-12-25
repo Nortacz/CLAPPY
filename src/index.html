@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080a">
+<title>CLAPPY | Jakub Linart</title>
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clap" viewBox="0 0 24 24"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></symbol>
+  <symbol id="scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="set" viewBox="0 0 24 24"><path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"/><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"/><path d="m9 15 6-6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></symbol>
+  <symbol id="timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="max" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+  <symbol id="kbd" viewBox="0 0 24 24"><path d="M7 16h10"/><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+</svg>
+
+<div id="splash" aria-hidden="true"><i></i><i></i><i></i><i></i><!--LOGO--><b>CLAPPY</b><hr><span>by Jakub Linart</span></div>
+
+<header class="top">
+  <div class="brand"><div class="mark"><svg class="i"><use href="#clap"/></svg></div><div class="word">CLAPPY</div></div>
+  <button class="proj" id="proj" type="button"></button>
+  <div class="sp sp2"></div>
+  <div class="modes top-modes">
+    <button class="m-sl" type="button"><svg class="i"><use href="#clap"/></svg><span data-t="slate"></span><span class="k">F1</span></button>
+    <button class="m-pt" type="button"><svg class="i"><use href="#pin"/></svg><span>Point</span><span class="k">F2</span></button>
+  </div>
+  <div class="sp"></div>
+  <button class="btn" id="bExport" type="button"><svg class="i"><use href="#dl"/></svg><span class="tx">Export</span></button>
+  <button class="btn ic" id="bSettings" type="button" data-ta="settings"><svg class="i"><use href="#set"/></svg></button>
+</header>
+
+<main class="main">
+  <section class="ctl">
+    <div class="modes mob-modes">
+      <button class="m-sl" type="button"><svg class="i"><use href="#clap"/></svg><span data-t="slate"></span></button>
+      <button class="m-pt" type="button"><svg class="i"><use href="#pin"/></svg><span>Point</span></button>
+    </div>
+
+    <div class="card tc">
+      <div class="tch"><span class="live" id="live">LIVE</span><span class="lbl" id="tcLbl"></span><span class="sp"></span><span class="lbl" id="today"></span></div>
+      <div class="tcv mono" id="tcv" data-ta="bigSlate"><span id="tH">00</span><span class="c">:</span><span id="tM">00</span><span class="c">:</span><span id="tS">00</span><span class="c" id="tSep">:</span><span class="f" id="tF">00</span></div>
+      <div class="fps">
+        <span class="lbl" data-t="time"></span>
+        <div class="seg" id="segTime">
+          <button type="button" data-v="real"><svg class="i"><use href="#clock"/></svg>Real</button>
+          <button type="button" data-v="sync"><svg class="i"><use href="#link"/></svg>Sync</button>
+          <button type="button" data-v="zero"><svg class="i"><use href="#timer"/></svg>Zero</button>
+        </div>
+        <span class="lbl">Frame rate</span>
+        <div class="seg" id="segFps">
+          <button type="button" class="mono" data-v="24">24</button>
+          <button type="button" class="mono" data-v="25">25</button>
+          <button type="button" class="mono" data-v="50i">50i</button>
+          <button type="button" class="mono" data-v="30">29.97</button>
+          <button type="button" class="mono" data-v="50">50</button>
+          <button type="button" class="mono" data-v="60">59.94</button>
+        </div>
+      </div>
+      <div class="tcf" id="tcfSync">
+        <span class="chip" id="syncChip"></span>
+        <span class="sp"></span>
+        <button class="btn" id="bEnter" type="button"><svg class="i"><use href="#kbd"/></svg><span data-t="enterTc"></span></button>
+        <button class="btn" id="bScan" type="button"><svg class="i"><use href="#scan"/></svg><span data-t="scan"></span></button>
+      </div>
+      <div class="tcf" id="tcfZero">
+        <span class="chip" id="zeroChip"></span>
+        <span class="sp"></span>
+        <button class="btn" id="bZeroReset" type="button"><svg class="i"><use href="#reset"/></svg><span data-t="reset"></span></button>
+        <button class="btn pri" id="bZeroRun" type="button"></button>
+      </div>
+    </div>
+
+    <div class="cnt slate-only">
+      <div class="card ct"><div class="lbl" data-t="scene"></div><input class="ctn" id="nScene" inputmode="numeric" autocomplete="off"><div class="ctb"><button class="key" type="button" data-k="scene" data-d="-1" data-ta="minus"><svg class="i"><use href="#minus"/></svg></button><button class="key" type="button" data-k="scene" data-d="1" data-ta="plus"><svg class="i"><use href="#plus"/></svg></button></div></div>
+      <div class="card ct"><div class="lbl" data-t="setup"></div><input class="ctn" id="nSetup" inputmode="numeric" autocomplete="off"><div class="ctb"><button class="key" type="button" data-k="setup" data-d="-1" data-ta="minus"><svg class="i"><use href="#minus"/></svg></button><button class="key" type="button" data-k="setup" data-d="1" data-ta="plus"><svg class="i"><use href="#plus"/></svg></button></div></div>
+      <div class="card ct"><div class="lbl" data-t="take"></div><input class="ctn ac" id="nTake" inputmode="numeric" autocomplete="off"><div class="ctb"><button class="key" type="button" data-k="take" data-d="-1" data-ta="minus"><svg class="i"><use href="#minus"/></svg></button><button class="key" type="button" data-k="take" data-d="1" data-ta="plus"><svg class="i"><use href="#plus"/></svg></button></div></div>
+    </div>
+    <button class="big slate-only" id="bSlate" type="button"><span class="ico"><svg class="i"><use href="#clap"/></svg></span><span><div class="t" data-t="slate"></div><div class="s"><span class="kbd" data-t="kSpace"></span><span data-t="slateSub"></span></div></span><span class="n" id="slateLbl"></span></button>
+    <div class="row slate-only"><button class="btn" id="bNextSetup" type="button" data-t="nextSetup"></button><button class="btn" id="bNewScene" type="button" data-t="newScene"></button><button class="btn ic" id="bFull" type="button" data-ta="bigSlate"><svg class="i"><use href="#max"/></svg></button></div>
+    <div class="slate-only">
+      <div class="lbl" style="margin:4px 0 10px" data-t="quickNotes"></div>
+      <div class="tags" id="qNotes"></div>
+    </div>
+
+    <label class="note-in point-only"><svg class="i"><use href="#pen"/></svg><input id="pNote" autocomplete="off" data-tp="pointNote"></label>
+    <div class="qps point-only" id="qPoints"></div>
+    <button class="big point-only" id="bPoint" type="button"><span class="ico"><svg class="i"><use href="#pin"/></svg></span><span><div class="t">Point</div><div class="s"><span class="kbd">ENTER</span><span data-t="pointSub"></span></div></span><span class="n" id="pointLbl"></span></button>
+  </section>
+
+  <section class="log">
+    <div class="logh">
+      <h2 data-t="log"></h2><span class="sp"></span>
+      <div class="seg" id="segFilter">
+        <button type="button" data-v="all" data-t="fAll"></button>
+        <button type="button" data-v="klapka" data-t="fSlates"></button>
+        <button type="button" data-v="point" data-t="fPoints"></button>
+        <button type="button" data-v="ok" data-t="fGood"></button>
+      </div>
+      <label class="srch"><svg class="i"><use href="#search"/></svg><input id="q" type="search" autocomplete="off" data-tp="search"></label>
+    </div>
+    <div class="stats">
+      <div class="card stat"><span class="lbl" data-t="fSlates"></span><b class="g" id="stS">0</b></div>
+      <div class="card stat"><span class="lbl" data-t="fPoints"></span><b class="am" id="stP">0</b></div>
+      <div class="card stat"><span class="lbl" data-t="goodTakes"></span><b id="stG">0</b></div>
+      <div class="card stat"><span class="lbl" data-t="shooting"></span><b id="stT">0:00</b></div>
+    </div>
+    <div class="tbl" id="tbl"></div>
+  </section>
+</main>
+<input type="file" id="fImport" accept=".json,application/json" hidden>
+<!--PAYLOAD-->
+<script>
+/*JS*/
+</script>
+</body>
+</html>

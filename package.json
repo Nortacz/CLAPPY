@@ -1,0 +1,46 @@
+{
+  "name": "clappy",
+  "version": "1.0.1",
+  "description": "CLAPPY – slate, point and camera timecode logger",
+  "main": "main.js",
+  "author": "Jakub Linart",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node build.js && electron .",
+    "start:debug": "electron . --debug",
+    "dist": "node build.js && electron-builder --win nsis portable",
+    "build": "node build.js",
+    "apk": "node build-apk.js",
+    "test": "node build.js && electron test/app.test.js && electron test/scan.test.js"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "cz.jakublinart.clappy",
+    "productName": "CLAPPY",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/clappy.html",
+      "package.json"
+    ],
+    "win": {
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "CLAPPY-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "CLAPPY-Portable-${version}.${ext}"
+    }
+  }
+}

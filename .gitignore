@@ -1,0 +1,9 @@
+node_modules/
+dist/
+app/
+android/build/
+# signing key and its password: never publish
+android/keystore/
+*.jks
+*.keystore
+heslo.txt
