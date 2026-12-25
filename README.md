@@ -6,7 +6,7 @@
 
 **CLAPPY** je klapka a zapisovač timecodu pro natáčení, na **Android** a **Windows**. Zapisuje klapky a důležité okamžiky s timecodem kamery a na konci dne z nich udělá markery pro DaVinci Resolve, tabulku nebo report. Funguje bez internetu. Aplikace je česky i anglicky.
 
-**Verze 1.0.1** · Jakub Linart
+**Verze 1.0.1** · by Jakub Linart
 
 ![Telefon: úvodní obrazovka, klapka, skenování, synchronizace, point](docs/telefon.png)
 
@@ -182,7 +182,7 @@ Na Windows stačí dvojklik na `BUILD.bat`.
 
 **CLAPPY** is a slate and timecode logger for film and video shoots, for **Android** and **Windows**. It logs slates and important moments with your camera's timecode, and at the end of the day turns them into DaVinci Resolve markers, a spreadsheet or a report. It works offline. The app is in Czech and English.
 
-**Version 1.0.1** · Jakub Linart
+**Version 1.0.1** · by Jakub Linart
 
 **Contents:** [Quick start](#quick-start) · [Slate mode](#slate-mode) · [Point mode](#point-mode) · [Time and frame rate](#time-and-frame-rate) · [Syncing](#syncing-with-the-camera) · [Today's log](#todays-log) · [Exporting](#exporting) · [Settings](#settings) · [Installation](#installation)
 
