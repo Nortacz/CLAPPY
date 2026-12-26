@@ -170,8 +170,6 @@ Na Windows stačí dvojklik na `BUILD.bat`.
 | `vendor/` | písma a offline čtení čísel |
 | `test/` | automatické testy |
 
-**Podpisový klíč** pro Android je v `android/keystore/` a do repozitáře nepatří. Bez něj nejde vydat aktualizaci, proto ho zálohuj. Když složka chybí, `npm run apk` vytvoří nový klíč.
-
 ## Práva
 
 © 2026 Jakub Linart. Všechna práva vyhrazena. Použité knihovny a písma mají vlastní licence, viz [THIRD-PARTY.md](THIRD-PARTY.md).
@@ -331,8 +329,6 @@ npm test         # app and scanner tests
 npm run dist     # EXE into dist
 npm run apk      # APK into dist
 ```
-
-The Android signing key belongs in `android/keystore/` and is not part of the repository. If the folder is missing, `npm run apk` creates a new key.
 
 ## Rights
 
